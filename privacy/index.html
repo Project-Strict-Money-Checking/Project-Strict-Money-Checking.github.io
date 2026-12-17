@@ -43,7 +43,7 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>개인정보처리방침</h1>
-      <p class="meta">시행일자: 2026-04-23 · 앱 이름: 자린이와 고비 (Zarinegobi) · 개발자: 자린이와 고비들</p>
+      <p class="meta">시행일자: 2026-12-17 · 앱 이름: 자린이와 고비 (Zarinegobi) · 개발자: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들(이하 "개발자")는 iOS·iPadOS 앱 <strong>자린이와 고비(Zarinegobi)</strong>(이하 "앱")의
@@ -63,6 +63,7 @@
         <tr><td>iCloud(Apple)</td><td>상기 로컬 데이터의 클라우드 사본</td><td>Apple이 관리, 개발자 접근 불가</td></tr>
         <tr><td>Firebase Analytics(Google)</td><td>익명 앱 사용 이벤트, 기기 모델·OS 버전·언어, 앱 버전, 대략적 지역</td><td>통계·품질 개선 목적, 익명 집계</td></tr>
         <tr><td>Google AdMob</td><td>광고 ID(IDFA 등), IP 주소, 광고 노출·클릭 이벤트</td><td>광고 게재 및 집계 목적</td></tr>
+        <tr><td>카테고리 추천(Apple Private Cloud Compute, Google Gemini)</td><td>지출을 적을 때 입력한 메모와 카테고리 이름 목록</td><td>카테고리 추천에만 쓰고 개발자에게 전달되지 않음. 기기 안 모델로 처리되면 전송하지 않음</td></tr>
       </tbody>
     </table>
 
@@ -89,6 +90,8 @@
     <ul>
       <li><strong>Apple Inc. (iCloud / CloudKit)</strong> — 이용자 기기 간 데이터 동기화 · <a href="https://www.apple.com/legal/privacy/kr/" rel="noopener">개인정보 보호정책</a></li>
       <li><strong>Google LLC (Firebase Analytics)</strong> — 익명 사용 통계 · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호정책</a></li>
+      <li><strong>Apple Inc. (Private Cloud Compute)</strong> — 카테고리 추천(iOS·macOS 27 이상) · <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute 보안 안내</a></li>
+      <li><strong>Google LLC (Firebase AI Logic, Gemini)</strong> — 카테고리 추천 · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호정책</a></li>
       <li><strong>Google LLC (Google AdMob)</strong> — 광고 게재 · <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener">Google 광고 정책</a></li>
     </ul>
 
@@ -103,7 +106,7 @@
     </ul>
 
     <h2>7. 데이터 안전성 확보</h2>
-    <p>앱은 이용자 데이터를 외부 서버로 전송하지 않으며, iCloud 동기화는 Apple의 암호화된 CloudKit 인프라를 사용합니다. 제3자 서비스(Firebase, AdMob)와의 통신은 TLS로 암호화됩니다.</p>
+    <p>앱은 이용자 데이터를 개발자가 운영하는 서버로 전송하지 않으며, iCloud 동기화는 Apple의 암호화된 CloudKit 인프라를 사용합니다. 카테고리 추천을 위해 메모를 Apple Private Cloud Compute 또는 Google Gemini로 보낼 수 있으며, 제3자 서비스(Apple, Firebase, AdMob)와의 통신은 TLS로 암호화됩니다.</p>
 
     <h2>8. 아동의 개인정보</h2>
     <p>앱은 만 13세 미만 아동을 주요 대상으로 하지 않으며, 개발자가 만 13세 미만 아동으로부터 직접 개인정보를 수집하지 않습니다. 법정 대리인의 동의 없이 아동의 개인정보가 수집된 사실이 확인될 경우 즉시 삭제합니다.</p>
@@ -128,7 +131,7 @@
     </ul>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">시행일자: 2026-04-23 · 버전 1.0</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">시행일자: 2026-12-17 · 버전 1.1</p>
   </div>
 </main>
 
