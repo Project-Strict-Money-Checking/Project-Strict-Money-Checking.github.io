@@ -42,7 +42,7 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: 2026-12-17 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
+      <p class="meta">Effective date: 2026-12-19 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들 ("the developer") values the privacy of users of the iOS/iPadOS application <strong>Zarinegobi (자린이와 고비)</strong> ("the app") and complies with applicable laws. This policy transparently describes how information is handled while you use the app.</p>
@@ -53,26 +53,28 @@
     </blockquote>
 
     <h2>1. Information processed</h2>
-    <p>The app processes only the limited information listed below. The developer does not collect or store any data on its own servers; the items below are processed through third-party services (Google, Apple).</p>
+    <p>The app processes only the limited information listed below. The only information the developer collects and stores itself is the first-launch signal described in 1-1; the other items below are processed through third-party services (Google, Apple).</p>
     <table>
       <thead><tr><th>Actor</th><th>Items</th><th>Nature</th></tr></thead>
       <tbody>
         <tr><td>App (local)</td><td>Income, spend, memos, categories, goals you enter</td><td>Your device and your iCloud only</td></tr>
         <tr><td>iCloud (Apple)</td><td>Cloud copy of the local data above</td><td>Managed by Apple; inaccessible to the developer</td></tr>
         <tr><td>Firebase Analytics (Google)</td><td>Anonymous app events, device model/OS/language, app version, coarse region</td><td>Aggregate stats for quality improvement</td></tr>
+        <tr><td>First-launch signal (developer server, Cloudflare)</td><td>Device model, OS version, language, app version</td><td>Used to count installs; contains nothing that identifies you or your device</td></tr>
         <tr><td>Google AdMob</td><td>Advertising identifier (IDFA etc.), IP address, ad impressions/clicks</td><td>Ad delivery and measurement</td></tr>
         <tr><td>Category suggestions (Apple Private Cloud Compute, Google Gemini)</td><td>The memo you enter for an expense, and your list of category names</td><td>Used only to suggest a category, not shared with the developer. Not sent when the on-device model handles it</td></tr>
       </tbody>
     </table>
 
     <h3>1-1. Information collected directly by the developer</h3>
-    <p>None. There is no sign-up process, and no user data is stored on servers operated by the developer.</p>
+    <p>When you open a newly installed app for the first time, it sends the device model, OS version, app version, and language setting once to a server operated by the developer (Cloudflare). This first-launch signal is used only to count installs; it contains nothing that identifies you or your device and is not used for advertising or tracking. We use Telegram to send the developer a notification containing the same values. There is no sign-up process, and the ledger data you enter is not stored on the developer's server.</p>
 
     <h2>2. Purposes of use</h2>
     <ol>
       <li>Ledger functionality: save and sync the data you enter across your device and iCloud.</li>
       <li>Quality improvement: detect crashes and improve features using anonymous Firebase Analytics statistics.</li>
       <li>Ad delivery: show in-app ads via Google AdMob and control ad frequency via advertising identifiers.</li>
+      <li>Install counting: count newly installed devices using the first-launch signal.</li>
     </ol>
 
     <h2>3. Retention period</h2>
@@ -80,6 +82,7 @@
       <li><strong>In-app ledger data</strong>: retained on your device/iCloud until you delete it or uninstall the app.</li>
       <li><strong>iCloud data</strong>: retained according to Apple's iCloud policy; you may delete it in Apple Settings.</li>
       <li><strong>Firebase Analytics data</strong>: retained per Google's default retention (up to 14 months).</li>
+      <li><strong>First-launch signal</strong>: stored on the developer's server for 24 months and then deleted automatically.</li>
       <li><strong>AdMob data</strong>: retained per Google's policies; you may reset the advertising identifier or limit tracking in device settings.</li>
     </ul>
 
@@ -90,6 +93,8 @@
       <li><strong>Google LLC (Firebase Analytics)</strong> — anonymous usage statistics · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
       <li><strong>Apple Inc. (Private Cloud Compute)</strong> — category suggestions (iOS and macOS 27 or later) · <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute security guide</a></li>
       <li><strong>Google LLC (Firebase AI Logic, Gemini)</strong> — category suggestions · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
+      <li><strong>Cloudflare, Inc.</strong> — hosting of the developer server that receives the first-launch signal (United States) · <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy Policy</a></li>
+      <li><strong>Telegram</strong> — delivers a notification with the same values to the developer · <a href="https://telegram.org/privacy" rel="noopener">Telegram Privacy Policy</a></li>
       <li><strong>Google LLC (Google AdMob)</strong> — advertising · <a href="https://policies.google.com/technologies/ads" rel="noopener">Google Ads policies</a></li>
     </ul>
 
@@ -104,7 +109,7 @@
     </ul>
 
     <h2>7. Data security</h2>
-    <p>The app does not transmit your data to servers operated by the developer. iCloud sync uses Apple's encrypted CloudKit infrastructure. To suggest a category, the app may send your memo to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
+    <p>The app does not transmit the ledger data you enter to servers operated by the developer (the first-launch signal is the only exception). iCloud sync uses Apple's encrypted CloudKit infrastructure. To suggest a category, the app may send your memo to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
 
     <h2>8. Children's privacy</h2>
     <p>The app is not intended for children under the age of 13, and the developer does not knowingly collect personal information from children under 13. If we become aware that personal information from a child under 13 has been collected without proper consent, we will delete it promptly.</p>
@@ -123,7 +128,7 @@
     <p>If you have concerns about the handling of your personal information, please contact the privacy officer above first. You may also contact your local data protection authority. Users residing in the Republic of Korea may additionally contact the Korea Internet &amp; Security Agency (KISA, privacy.kisa.or.kr).</p>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-17 · Version 1.1</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-19 · Version 1.2</p>
   </div>
 </main>
 

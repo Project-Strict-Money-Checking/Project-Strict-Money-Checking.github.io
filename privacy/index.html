@@ -43,7 +43,7 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>개인정보처리방침</h1>
-      <p class="meta">시행일자: 2026-12-17 · 앱 이름: 자린이와 고비 (Zarinegobi) · 개발자: 자린이와 고비들</p>
+      <p class="meta">시행일자: 2026-12-19 · 앱 이름: 자린이와 고비 (Zarinegobi) · 개발자: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들(이하 "개발자")는 iOS·iPadOS 앱 <strong>자린이와 고비(Zarinegobi)</strong>(이하 "앱")의
@@ -55,26 +55,28 @@
     </blockquote>
 
     <h2>1. 수집하는 정보의 항목</h2>
-    <p>앱은 다음의 정보만을 제한적으로 처리합니다. 개발자가 직접 수집·저장하는 데이터는 존재하지 않으며, 아래 항목들은 제3자 서비스(Google, Apple)를 통해 처리됩니다.</p>
+    <p>앱은 다음의 정보만을 제한적으로 처리합니다. 개발자가 직접 수집·저장하는 정보는 1-1에 적은 앱 첫 실행 신호뿐이며, 나머지 항목은 제3자 서비스(Google, Apple)를 통해 처리됩니다.</p>
     <table>
       <thead><tr><th>주체</th><th>처리 항목</th><th>성격</th></tr></thead>
       <tbody>
         <tr><td>앱(로컬)</td><td>이용자가 입력한 수입·지출·메모·카테고리·목표 등</td><td>이용자 기기 및 이용자의 iCloud 전용</td></tr>
         <tr><td>iCloud(Apple)</td><td>상기 로컬 데이터의 클라우드 사본</td><td>Apple이 관리, 개발자 접근 불가</td></tr>
         <tr><td>Firebase Analytics(Google)</td><td>익명 앱 사용 이벤트, 기기 모델·OS 버전·언어, 앱 버전, 대략적 지역</td><td>통계·품질 개선 목적, 익명 집계</td></tr>
+        <tr><td>앱 첫 실행 신호(개발자 서버, Cloudflare)</td><td>기기 모델·OS 버전·언어, 앱 버전</td><td>설치 수 집계 목적, 이용자·기기를 알아볼 수 있는 값 없음</td></tr>
         <tr><td>Google AdMob</td><td>광고 ID(IDFA 등), IP 주소, 광고 노출·클릭 이벤트</td><td>광고 게재 및 집계 목적</td></tr>
         <tr><td>카테고리 추천(Apple Private Cloud Compute, Google Gemini)</td><td>지출을 적을 때 입력한 메모와 카테고리 이름 목록</td><td>카테고리 추천에만 쓰고 개발자에게 전달되지 않음. 기기 안 모델로 처리되면 전송하지 않음</td></tr>
       </tbody>
     </table>
 
     <h3>1-1. 개발자가 직접 수집하는 정보</h3>
-    <p>없습니다. 회원가입 절차가 없으며, 개발자 운영 서버에 이용자 데이터를 저장하지 않습니다.</p>
+    <p>새로 설치한 앱을 처음 실행하면 기기 모델, 운영체제 버전, 앱 버전, 언어 설정을 개발자가 운영하는 서버(Cloudflare)로 한 번 보냅니다(앱 첫 실행 신호). 설치 수를 세는 데만 쓰며, 이용자나 기기를 알아볼 수 있는 값은 포함하지 않고 광고나 추적에는 쓰지 않습니다. 같은 내용을 개발자에게 알림으로 보내기 위해 Telegram을 이용합니다. 회원가입 절차가 없으며, 이용자가 입력한 가계부 데이터는 개발자 서버에 저장하지 않습니다.</p>
 
     <h2>2. 정보의 이용 목적</h2>
     <ol>
       <li>가계부 기능 제공: 이용자가 입력한 데이터를 기기와 iCloud에 저장·동기화합니다.</li>
       <li>서비스 품질 개선: Firebase Analytics의 익명 통계를 기반으로 오류 감지 및 기능 개선에 활용합니다.</li>
       <li>광고 게재: Google AdMob을 통해 앱 내 광고를 표시하고, 광고 ID를 기반으로 광고 빈도를 제어합니다.</li>
+      <li>설치 수 집계: 앱 첫 실행 신호로 새로 설치된 기기 수를 셉니다.</li>
     </ol>
 
     <h2>3. 보유 및 이용 기간</h2>
@@ -82,6 +84,7 @@
       <li><strong>앱 내 가계부 데이터</strong>: 이용자가 직접 삭제하거나 앱을 삭제할 때까지 이용자 기기/iCloud에 보관됩니다.</li>
       <li><strong>iCloud 저장 데이터</strong>: Apple의 iCloud 정책에 따라 보관되며, 이용자가 Apple 설정에서 삭제할 수 있습니다.</li>
       <li><strong>Firebase Analytics 데이터</strong>: Google의 기본 보관 기간(최대 14개월)에 따릅니다.</li>
+      <li><strong>앱 첫 실행 신호</strong>: 개발자 서버에 24개월 보관한 뒤 자동으로 삭제합니다.</li>
       <li><strong>AdMob 데이터</strong>: Google의 보관 정책에 따르며, 이용자는 기기 설정에서 광고 ID를 재설정하거나 추적을 제한할 수 있습니다.</li>
     </ul>
 
@@ -92,6 +95,8 @@
       <li><strong>Google LLC (Firebase Analytics)</strong> — 익명 사용 통계 · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호정책</a></li>
       <li><strong>Apple Inc. (Private Cloud Compute)</strong> — 카테고리 추천(iOS·macOS 27 이상) · <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute 보안 안내</a></li>
       <li><strong>Google LLC (Firebase AI Logic, Gemini)</strong> — 카테고리 추천 · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호정책</a></li>
+      <li><strong>Cloudflare, Inc.</strong> — 앱 첫 실행 신호를 받는 개발자 서버 운영(미국) · <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare 개인정보 보호정책</a></li>
+      <li><strong>Telegram</strong> — 앱 첫 실행 신호와 같은 내용을 개발자에게 알림으로 전달 · <a href="https://telegram.org/privacy" rel="noopener">Telegram 개인정보 보호정책</a></li>
       <li><strong>Google LLC (Google AdMob)</strong> — 광고 게재 · <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener">Google 광고 정책</a></li>
     </ul>
 
@@ -106,7 +111,7 @@
     </ul>
 
     <h2>7. 데이터 안전성 확보</h2>
-    <p>앱은 이용자 데이터를 개발자가 운영하는 서버로 전송하지 않으며, iCloud 동기화는 Apple의 암호화된 CloudKit 인프라를 사용합니다. 카테고리 추천을 위해 메모를 Apple Private Cloud Compute 또는 Google Gemini로 보낼 수 있으며, 제3자 서비스(Apple, Firebase, AdMob)와의 통신은 TLS로 암호화됩니다.</p>
+    <p>앱은 이용자가 입력한 가계부 데이터를 개발자가 운영하는 서버로 전송하지 않으며(앱 첫 실행 신호 제외), iCloud 동기화는 Apple의 암호화된 CloudKit 인프라를 사용합니다. 카테고리 추천을 위해 메모를 Apple Private Cloud Compute 또는 Google Gemini로 보낼 수 있으며, 제3자 서비스(Apple, Firebase, AdMob)와의 통신은 TLS로 암호화됩니다.</p>
 
     <h2>8. 아동의 개인정보</h2>
     <p>앱은 만 13세 미만 아동을 주요 대상으로 하지 않으며, 개발자가 만 13세 미만 아동으로부터 직접 개인정보를 수집하지 않습니다. 법정 대리인의 동의 없이 아동의 개인정보가 수집된 사실이 확인될 경우 즉시 삭제합니다.</p>
@@ -131,7 +136,7 @@
     </ul>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">시행일자: 2026-12-17 · 버전 1.1</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">시행일자: 2026-12-19 · 버전 1.2</p>
   </div>
 </main>
 

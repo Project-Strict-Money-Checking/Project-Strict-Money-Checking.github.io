@@ -42,7 +42,7 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>プライバシーポリシー</h1>
-      <p class="meta">施行日: 2026-12-17 · アプリ: ザリネゴビ（Zarinegobi / 자린이와 고비）· 開発者: 자린이와 고비들</p>
+      <p class="meta">施行日: 2026-12-19 · アプリ: ザリネゴビ（Zarinegobi / 자린이와 고비）· 開発者: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들（以下「開発者」）は、iOS・iPadOS 向けアプリ <strong>ザリネゴビ（Zarinegobi）</strong>（以下「本アプリ」）の利用者のプライバシーを尊重し、関連法令を遵守します。本ポリシーは、本アプリ利用時の情報の取り扱いについて透明に説明するものです。</p>
@@ -53,26 +53,28 @@
     </blockquote>
 
     <h2>1. 取り扱う情報の項目</h2>
-    <p>本アプリは以下の限定的な情報のみを取り扱います。開発者が直接収集・保存するデータは存在せず、下記項目は第三者サービス（Google、Apple）を通じて処理されます。</p>
+    <p>本アプリは以下の限定的な情報のみを取り扱います。開発者が直接収集・保存する情報は 1-1 に記載のアプリ初回起動シグナルのみで、その他の項目は第三者サービス（Google、Apple）を通じて処理されます。</p>
     <table>
       <thead><tr><th>主体</th><th>項目</th><th>性格</th></tr></thead>
       <tbody>
         <tr><td>アプリ（ローカル）</td><td>利用者が入力した収入・支出・メモ・カテゴリ・目標など</td><td>利用者のデバイスおよび利用者の iCloud のみ</td></tr>
         <tr><td>iCloud（Apple）</td><td>上記ローカルデータのクラウド複製</td><td>Apple が管理、開発者アクセス不可</td></tr>
         <tr><td>Firebase Analytics（Google）</td><td>匿名のアプリ使用イベント、デバイスモデル・OS・言語、アプリバージョン、おおまかな地域</td><td>統計・品質改善目的、匿名集計</td></tr>
+        <tr><td>アプリ初回起動シグナル（開発者サーバー、Cloudflare）</td><td>デバイスモデル・OS バージョン・言語、アプリバージョン</td><td>インストール数の集計目的、利用者や端末を識別できる値は含まない</td></tr>
         <tr><td>Google AdMob</td><td>広告識別子（IDFA 等）、IP アドレス、広告表示・クリックイベント</td><td>広告配信・効果測定目的</td></tr>
         <tr><td>カテゴリのおすすめ（Apple Private Cloud Compute、Google Gemini）</td><td>支出の記録時に入力したメモとカテゴリ名の一覧</td><td>カテゴリのおすすめにのみ使用し、開発者には共有されません。デバイス上のモデルで処理される場合は送信しません</td></tr>
       </tbody>
     </table>
 
     <h3>1-1. 開発者が直接収集する情報</h3>
-    <p>ありません。会員登録はなく、開発者が運営するサーバーに利用者データを保存することもありません。</p>
+    <p>新しくインストールしたアプリを初めて起動すると、デバイスモデル、OS バージョン、アプリバージョン、言語設定を開発者が運営するサーバー（Cloudflare）へ一度だけ送信します（アプリ初回起動シグナル）。インストール数の集計にのみ使用し、利用者や端末を識別できる値は含まず、広告やトラッキングには使用しません。同じ内容を開発者に通知するため Telegram を利用します。会員登録はなく、利用者が入力した家計簿データを開発者のサーバーに保存することもありません。</p>
 
     <h2>2. 利用目的</h2>
     <ol>
       <li>家計簿機能の提供: 入力データを端末および iCloud に保存・同期します。</li>
       <li>品質改善: Firebase Analytics の匿名統計に基づき、クラッシュ検出や機能改善に活用します。</li>
       <li>広告配信: Google AdMob を通じてアプリ内広告を表示し、広告識別子で表示頻度を制御します。</li>
+      <li>インストール数の集計: アプリ初回起動シグナルで、新しくインストールされた端末の数を数えます。</li>
     </ol>
 
     <h2>3. 保有期間</h2>
@@ -80,6 +82,7 @@
       <li><strong>アプリ内家計簿データ</strong>: 利用者が削除するか、アプリを削除するまで端末／iCloud に保存されます。</li>
       <li><strong>iCloud データ</strong>: Apple の iCloud ポリシーに従い保管され、利用者は Apple 設定から削除可能です。</li>
       <li><strong>Firebase Analytics データ</strong>: Google の既定保管期間（最長 14 か月）に従います。</li>
+      <li><strong>アプリ初回起動シグナル</strong>: 開発者サーバーに 24 か月保管した後、自動的に削除します。</li>
       <li><strong>AdMob データ</strong>: Google の方針に従います。利用者は端末設定で広告識別子をリセットまたは追跡制限できます。</li>
     </ul>
 
@@ -90,6 +93,8 @@
       <li><strong>Google LLC（Firebase Analytics）</strong>— 匿名使用統計 · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase プライバシーとセキュリティ</a></li>
       <li><strong>Apple Inc.（Private Cloud Compute）</strong>— カテゴリのおすすめ（iOS・macOS 27 以降）· <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute セキュリティガイド</a></li>
       <li><strong>Google LLC（Firebase AI Logic、Gemini）</strong>— カテゴリのおすすめ · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase プライバシーとセキュリティ</a></li>
+      <li><strong>Cloudflare, Inc.</strong>— アプリ初回起動シグナルを受け取る開発者サーバーの運営（米国）· <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare プライバシーポリシー</a></li>
+      <li><strong>Telegram</strong>— 同じ内容を開発者へ通知として送信 · <a href="https://telegram.org/privacy" rel="noopener">Telegram プライバシーポリシー</a></li>
       <li><strong>Google LLC（Google AdMob）</strong>— 広告配信 · <a href="https://policies.google.com/technologies/ads?hl=ja" rel="noopener">Google 広告ポリシー</a></li>
     </ul>
 
@@ -104,7 +109,7 @@
     </ul>
 
     <h2>7. データの安全確保</h2>
-    <p>本アプリは利用者データを開発者が運営するサーバーへ送信しません。iCloud 同期は Apple の暗号化された CloudKit インフラを使用します。カテゴリのおすすめのため、メモを Apple Private Cloud Compute または Google Gemini に送信することがあります。第三者サービス（Apple、Firebase、AdMob）との通信は TLS で暗号化されます。</p>
+    <p>本アプリは利用者が入力した家計簿データを開発者が運営するサーバーへ送信しません（アプリ初回起動シグナルを除く）。iCloud 同期は Apple の暗号化された CloudKit インフラを使用します。カテゴリのおすすめのため、メモを Apple Private Cloud Compute または Google Gemini に送信することがあります。第三者サービス（Apple、Firebase、AdMob）との通信は TLS で暗号化されます。</p>
 
     <h2>8. 子どものプライバシー</h2>
     <p>本アプリは 13 歳未満の子どもを主たる対象としておらず、開発者が 13 歳未満の子どもから個人情報を直接収集することはありません。法的保護者の同意なく 13 歳未満の情報が収集されたことが判明した場合、速やかに削除します。</p>
@@ -123,7 +128,7 @@
     <p>個人情報の取り扱いについてご懸念がある場合は、まず上記のプライバシー責任者までご連絡ください。必要に応じて、各国の個人情報保護当局へ相談することも可能です。日本の利用者は個人情報保護委員会（ppc.go.jp）、韓国の利用者は韓国インターネット振興院（KISA, privacy.kisa.or.kr）にご相談いただけます。</p>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">施行日: 2026-12-17 · バージョン 1.1</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">施行日: 2026-12-19 · バージョン 1.2</p>
   </div>
 </main>
 
