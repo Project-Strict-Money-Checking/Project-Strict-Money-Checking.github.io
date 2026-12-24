@@ -42,7 +42,7 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: 2026-12-17 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
+      <p class="meta">Effective date: 2026-12-23 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들 ("the developer") values the privacy of users of the iOS/iPadOS application <strong>Zarinegobi (자린이와 고비)</strong> ("the app") and complies with applicable laws. This policy transparently describes how information is handled while you use the app.</p>
@@ -53,7 +53,7 @@
     </blockquote>
 
     <h2>1. Information processed</h2>
-    <p>The app processes only the limited information listed below. The developer does not collect or store any data on its own servers; the items below are processed through third-party services (Google, Apple).</p>
+    <p>The app processes only the limited information listed below. Apart from report emails you choose to send (1-1), the developer does not directly collect or store any data; the items below are processed through third-party services (Google, Apple).</p>
     <table>
       <thead><tr><th>Actor</th><th>Items</th><th>Nature</th></tr></thead>
       <tbody>
@@ -61,18 +61,20 @@
         <tr><td>iCloud (Apple)</td><td>Cloud copy of the local data above</td><td>Managed by Apple; inaccessible to the developer</td></tr>
         <tr><td>Firebase Analytics (Google)</td><td>Anonymous app events, device model/OS/language, app version, coarse region</td><td>Aggregate stats for quality improvement</td></tr>
         <tr><td>Google AdMob</td><td>Advertising identifier (IDFA etc.), IP address, ad impressions/clicks</td><td>Ad delivery and measurement</td></tr>
-        <tr><td>Category suggestions (Apple Private Cloud Compute, Google Gemini)</td><td>The memo you enter for an expense, and your list of category names</td><td>Used only to suggest a category, not shared with the developer. Not sent when the on-device model handles it</td></tr>
+        <tr><td>Category suggestions (Apple Private Cloud Compute, Google Gemini)</td><td>The memo you enter for an expense, merchant names read from payment notifications and Apple Pay payments, and your list of category names</td><td>Used only to suggest a category, not shared with the developer. Not sent when the on-device model handles it</td></tr>
+        <tr><td>Reading payment notifications (Apple Private Cloud Compute, Google Gemini)</td><td>Payment notification text passed to the app by a Shortcuts automation, the time received, your home currency, and your list of category names</td><td>The text is stored on your device as received. Only with your consent, it is sent to Apple Private Cloud Compute to be read; if that is unavailable or cannot read it, personal details such as names, card numbers and balances are masked and it is sent to Google Gemini. Masking is rule-based and may not catch everything. Apple Pay payments have no notification text, so this does not apply to them</td></tr>
       </tbody>
     </table>
 
     <h3>1-1. Information collected directly by the developer</h3>
-    <p>None. There is no sign-up process, and no user data is stored on servers operated by the developer.</p>
+    <p>There is no sign-up process, and no user data is stored on servers operated by the developer. However, if you choose to send a notification report by email, the developer receives the notification text, with names, card numbers and the like masked, and your email address. Some details may remain unmasked, so you can review the content before sending.</p>
 
     <h2>2. Purposes of use</h2>
     <ol>
       <li>Ledger functionality: save and sync the data you enter across your device and iCloud.</li>
       <li>Quality improvement: detect crashes and improve features using anonymous Firebase Analytics statistics.</li>
       <li>Ad delivery: show in-app ads via Google AdMob and control ad frequency via advertising identifiers.</li>
+      <li>Payment notifications: create spending candidates from payment notifications, and improve recognition using notifications you report.</li>
     </ol>
 
     <h2>3. Retention period</h2>
@@ -81,6 +83,9 @@
       <li><strong>iCloud data</strong>: retained according to Apple's iCloud policy; you may delete it in Apple Settings.</li>
       <li><strong>Firebase Analytics data</strong>: retained per Google's default retention (up to 14 months).</li>
       <li><strong>AdMob data</strong>: retained per Google's policies; you may reset the advertising identifier or limit tracking in device settings.</li>
+      <li><strong>Received payment notifications</strong>: kept on your device for up to 30 days if unprocessed, or 7 days if filtered out as not a payment, and deleted the next time you open the app after that period.</li>
+      <li><strong>"Muted Notifications" and "Treated as Payments" lists</strong>: the original text of notifications you chose is kept on your device until you remove it from the list or uninstall the app (up to 200 entries per list).</li>
+      <li><strong>Text sent to Google Gemini</strong>: Google does not use it to improve its products, and keeps it for a limited period to detect prohibited use (<a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API Additional Terms</a>). Apple Private Cloud Compute uses it only to handle the request and does not store it.</li>
     </ul>
 
     <h2>4. Third-party providers and processors</h2>
@@ -88,8 +93,8 @@
     <ul>
       <li><strong>Apple Inc. (iCloud / CloudKit)</strong> — cross-device sync · <a href="https://www.apple.com/legal/privacy/en-ww/" rel="noopener">Apple Privacy Policy</a></li>
       <li><strong>Google LLC (Firebase Analytics)</strong> — anonymous usage statistics · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
-      <li><strong>Apple Inc. (Private Cloud Compute)</strong> — category suggestions (iOS and macOS 27 or later) · <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute security guide</a></li>
-      <li><strong>Google LLC (Firebase AI Logic, Gemini)</strong> — category suggestions · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
+      <li><strong>Apple Inc. (Private Cloud Compute)</strong> — category suggestions and, with your consent, reading payment notifications (iOS and macOS 27 or later) · <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute security guide</a></li>
+      <li><strong>Google LLC (Firebase AI Logic, Gemini)</strong> — category suggestions and, with your consent, reading payment notifications · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
       <li><strong>Google LLC (Google AdMob)</strong> — advertising · <a href="https://policies.google.com/technologies/ads" rel="noopener">Google Ads policies</a></li>
     </ul>
 
@@ -100,11 +105,12 @@
     <ul>
       <li><strong>Access / correction / deletion</strong>: You may view, edit, or delete in-app data at any time. iCloud data is managed via Apple Settings.</li>
       <li><strong>Opt-out</strong>: You may limit ads/analytics through your device settings or by uninstalling the app.</li>
+      <li><strong>Withdrawing consent</strong>: You can withdraw your consent to AI reading of payment notifications at any time by turning off "Setting → Import Payment Alerts → Read Notifications with AI" in the app. You can still use the feature without consent; notification text is then not sent and is read only by on-device rules. Merchant names read this way may still be sent to suggest a category, unless you turn off "AI Category Suggestion" in the settings of the expense entry screen.</li>
       <li><strong>Inquiries</strong>: Please contact the privacy officer below to exercise your rights.</li>
     </ul>
 
     <h2>7. Data security</h2>
-    <p>The app does not transmit your data to servers operated by the developer. iCloud sync uses Apple's encrypted CloudKit infrastructure. To suggest a category, the app may send your memo to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
+    <p>The app does not transmit your data to servers operated by the developer. iCloud sync uses Apple's encrypted CloudKit infrastructure. The app may send your memo or a merchant name (to suggest a category) and, with your consent, payment notification text to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
 
     <h2>8. Children's privacy</h2>
     <p>The app is not intended for children under the age of 13, and the developer does not knowingly collect personal information from children under 13. If we become aware that personal information from a child under 13 has been collected without proper consent, we will delete it promptly.</p>
@@ -123,7 +129,7 @@
     <p>If you have concerns about the handling of your personal information, please contact the privacy officer above first. You may also contact your local data protection authority. Users residing in the Republic of Korea may additionally contact the Korea Internet &amp; Security Agency (KISA, privacy.kisa.or.kr).</p>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-17 · Version 1.1</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-23 · Version 1.2</p>
   </div>
 </main>
 
