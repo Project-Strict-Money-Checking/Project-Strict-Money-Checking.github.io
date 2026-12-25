@@ -42,13 +42,13 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: 2026-12-17 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
+      <p class="meta">Effective date: 2026-12-25 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들 ("the developer") values the privacy of users of the iOS/iPadOS application <strong>Zarinegobi (자린이와 고비)</strong> ("the app") and complies with applicable laws. This policy transparently describes how information is handled while you use the app.</p>
 
     <blockquote>
-      The app does not directly collect or store personally identifiable information such as your name, phone number, or address.
+      The developer does not directly collect or store personally identifiable information such as your name, phone number, or address.
       The ledger data you enter is stored only in your own Apple iCloud account and is inaccessible to the developer.
     </blockquote>
 
@@ -61,18 +61,31 @@
         <tr><td>iCloud (Apple)</td><td>Cloud copy of the local data above</td><td>Managed by Apple; inaccessible to the developer</td></tr>
         <tr><td>Firebase Analytics (Google)</td><td>Anonymous app events, device model/OS/language, app version, coarse region</td><td>Aggregate stats for quality improvement</td></tr>
         <tr><td>Google AdMob</td><td>Advertising identifier (IDFA etc.), IP address, ad impressions/clicks</td><td>Ad delivery and measurement</td></tr>
-        <tr><td>Category suggestions (Apple Private Cloud Compute, Google Gemini)</td><td>The memo you enter for an expense, and your list of category names</td><td>Used only to suggest a category, not shared with the developer. Not sent when the on-device model handles it</td></tr>
+        <tr><td>Category suggestions (Apple Private Cloud Compute, Google Gemini)</td><td>The memo you enter for an expense or the store name in a payment alert, and your list of category names</td><td>Used only to suggest a category, not shared with the developer. Not sent when the on-device model handles it</td></tr>
+        <tr><td>Payment alert reading (Apple Private Cloud Compute, Google Gemini) — only if you agree to AI reading</td><td>Payment alert text, your category names, currency setting</td><td>Used to read the amount, store, date and category; not shared with the developer</td></tr>
       </tbody>
     </table>
 
     <h3>1-1. Information collected directly by the developer</h3>
     <p>None. There is no sign-up process, and no user data is stored on servers operated by the developer.</p>
 
+    <h3>1-2. Importing payment alerts</h3>
+    <p>If you set up a Shortcuts automation, the app receives the text of your payment alerts.</p>
+    <ul>
+      <li><strong>On-device storage</strong>: the text is stored unmasked on your device and is not synced through CloudKit. Text with no number that looks like an amount is not stored.</li>
+      <li><strong>Sending to AI</strong>: alert text is sent only if you agree to “Read Notifications with AI”. On iOS 27 or later it goes to Apple Private Cloud Compute first; if that is unavailable or cannot read it, it goes to Google Gemini (Firebase AI Logic).</li>
+      <li><strong>Masking</strong>: names, card numbers, running totals and balances are masked before sending to Gemini. Masking follows fixed rules, so some formats may not be fully masked.</li>
+      <li><strong>Not sent</strong>: the text of alerts you chose not to receive and of Apple Pay payments is not sent to AI. If category suggestions are on, the store name and category names are used for suggestions whether or not you agreed.</li>
+      <li><strong>Withdrawing consent</strong>: you can turn it off anytime on the Import Payment Alerts screen. Without consent, alerts are read on your device using fixed rules.</li>
+      <li><strong>Reports</strong>: if you choose to email us a misread alert, the developer receives the text masked as above.</li>
+    </ul>
+
     <h2>2. Purposes of use</h2>
     <ol>
       <li>Ledger functionality: save and sync the data you enter across your device and iCloud.</li>
       <li>Quality improvement: detect crashes and improve features using anonymous Firebase Analytics statistics.</li>
       <li>Ad delivery: show in-app ads via Google AdMob and control ad frequency via advertising identifiers.</li>
+      <li>Recording from payment alerts: read the amount, store, date and category to help you record spending.</li>
     </ol>
 
     <h2>3. Retention period</h2>
@@ -81,6 +94,7 @@
       <li><strong>iCloud data</strong>: retained according to Apple's iCloud policy; you may delete it in Apple Settings.</li>
       <li><strong>Firebase Analytics data</strong>: retained per Google's default retention (up to 14 months).</li>
       <li><strong>AdMob data</strong>: retained per Google's policies; you may reset the advertising identifier or limit tracking in device settings.</li>
+      <li><strong>Payment alert text</strong>: unprocessed alerts are deleted after 30 days, and alerts filtered out as non-payments after 7 days. Text you saved as a rule (accept or do not receive) stays on your device until you remove it. Content sent to an AI provider is handled under that provider's policy.</li>
     </ul>
 
     <h2>4. Third-party providers and processors</h2>
@@ -88,8 +102,8 @@
     <ul>
       <li><strong>Apple Inc. (iCloud / CloudKit)</strong> — cross-device sync · <a href="https://www.apple.com/legal/privacy/en-ww/" rel="noopener">Apple Privacy Policy</a></li>
       <li><strong>Google LLC (Firebase Analytics)</strong> — anonymous usage statistics · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
-      <li><strong>Apple Inc. (Private Cloud Compute)</strong> — category suggestions (iOS and macOS 27 or later) · <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute security guide</a></li>
-      <li><strong>Google LLC (Firebase AI Logic, Gemini)</strong> — category suggestions · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
+      <li><strong>Apple Inc. (Private Cloud Compute)</strong> — payment alert reading and category suggestions (iOS and macOS 27 or later) · <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute security guide</a></li>
+      <li><strong>Google LLC (Firebase AI Logic, Gemini)</strong> — payment alert reading and category suggestions · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security</a></li>
       <li><strong>Google LLC (Google AdMob)</strong> — advertising · <a href="https://policies.google.com/technologies/ads" rel="noopener">Google Ads policies</a></li>
     </ul>
 
@@ -104,7 +118,7 @@
     </ul>
 
     <h2>7. Data security</h2>
-    <p>The app does not transmit your data to servers operated by the developer. iCloud sync uses Apple's encrypted CloudKit infrastructure. To suggest a category, the app may send your memo to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
+    <p>The app does not transmit your data to servers operated by the developer. iCloud sync uses Apple's encrypted CloudKit infrastructure. The app may send your memo or a store name (to suggest a category), and payment alert text if you agreed, to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
 
     <h2>8. Children's privacy</h2>
     <p>The app is not intended for children under the age of 13, and the developer does not knowingly collect personal information from children under 13. If we become aware that personal information from a child under 13 has been collected without proper consent, we will delete it promptly.</p>
@@ -123,7 +137,7 @@
     <p>If you have concerns about the handling of your personal information, please contact the privacy officer above first. You may also contact your local data protection authority. Users residing in the Republic of Korea may additionally contact the Korea Internet &amp; Security Agency (KISA, privacy.kisa.or.kr).</p>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-17 · Version 1.1</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-25 · Version 1.2</p>
   </div>
 </main>
 
