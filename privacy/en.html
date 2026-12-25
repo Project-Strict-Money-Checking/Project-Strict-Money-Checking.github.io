@@ -42,18 +42,18 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: 2026-12-25 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
+      <p class="meta">Effective date: 2026-12-26 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들 ("the developer") values the privacy of users of the iOS/iPadOS application <strong>Zarinegobi (자린이와 고비)</strong> ("the app") and complies with applicable laws. This policy transparently describes how information is handled while you use the app.</p>
 
     <blockquote>
-      The developer does not directly collect or store personally identifiable information such as your name, phone number, or address.
-      The ledger data you enter is stored only in your own Apple iCloud account and is inaccessible to the developer.
+      The developer has no sign-up and does not ask for your name, phone number, or address. What you write in a message or email to us, and your email address if you email us, does reach the developer.
+      The ledger data you enter is stored in your own Apple iCloud account and is inaccessible to the developer.
     </blockquote>
 
     <h2>1. Information processed</h2>
-    <p>The app processes only the limited information listed below. The developer does not collect or store any data on its own servers; the items below are processed through third-party services (Google, Apple).</p>
+    <p>The app processes the information below. What the developer receives directly is listed in 1-1; the rest is processed on your device and by third-party services.</p>
     <table>
       <thead><tr><th>Actor</th><th>Items</th><th>Nature</th></tr></thead>
       <tbody>
@@ -63,11 +63,21 @@
         <tr><td>Google AdMob</td><td>Advertising identifier (IDFA etc.), IP address, ad impressions/clicks</td><td>Ad delivery and measurement</td></tr>
         <tr><td>Category suggestions (Apple Private Cloud Compute, Google Gemini)</td><td>The memo you enter for an expense or the store name in a payment alert, and your list of category names</td><td>Used only to suggest a category, not shared with the developer. Not sent when the on-device model handles it</td></tr>
         <tr><td>Payment alert reading (Apple Private Cloud Compute, Google Gemini) — only if you agree to AI reading</td><td>Payment alert text, your category names, currency setting</td><td>Used to read the amount, store, date and category; not shared with the developer</td></tr>
+        <tr><td>Firebase Crashlytics (Google)</td><td>Where a crash happened, device and OS details, installation identifier</td><td>Finding and fixing errors</td></tr>
+        <tr><td>Firebase Cloud Messaging (Google)</td><td>Installation identifier, push token</td><td>Sending news notifications</td></tr>
+        <tr><td>Firebase App Check (Google, Apple)</td><td>Device attestation token</td><td>Checking that requests come from the genuine app</td></tr>
       </tbody>
     </table>
 
     <h3>1-1. Information collected directly by the developer</h3>
-    <p>None. There is no sign-up process, and no user data is stored on servers operated by the developer.</p>
+    <p>The developer receives the following through a server we run on Cloudflare and by email. No identifier for you or your device is sent with it.</p>
+    <ul>
+      <li><strong>First launch</strong>: platform, app version, language, device model, and OS version when a new install is first opened</li>
+      <li><strong>In-app contact form</strong>: your message, platform, app version, language, device model, and OS version</li>
+      <li><strong>Purchase status</strong>: product, price, currency, storefront, and type of the purchase, renewal, and refund notices Apple sends</li>
+      <li><strong>Email inquiries and reports</strong>: your email address and the content</li>
+    </ul>
+    <p>What reaches the server is also forwarded to the developer as a Telegram message. Cloudflare processes server connection logs (such as IP address).</p>
 
     <h3>1-2. Importing payment alerts</h3>
     <p>If you set up a Shortcuts automation, the app receives the text of your payment alerts.</p>
@@ -97,6 +107,13 @@
       <li><strong>Payment alert text</strong>: unprocessed alerts are deleted after 30 days, and alerts filtered out as non-payments after 7 days. Text you saved as a rule (accept or do not receive) stays on your device until you remove it. Content sent to an AI provider is handled under that provider's policy.</li>
     </ul>
 
+    <h3>3-1. How data is destroyed</h3>
+    <ul>
+      <li>First-launch, purchase, and contact records on the server are deleted automatically, once a day, 24 months after they were stored.</li>
+      <li>Email inquiries are deleted when they are closed and no longer needed. Messages kept in Telegram are deleted on request.</li>
+      <li>Electronic files are deleted so they cannot be recovered. On-device data is removed when you delete it or delete the app.</li>
+    </ul>
+
     <h2>4. Third-party providers and processors</h2>
     <p>The developer does not provide or sell user information to third parties without your consent. The following services are used to operate the app and deliver analytics/advertising.</p>
     <ul>
@@ -107,6 +124,23 @@
       <li><strong>Google LLC (Google AdMob)</strong> — advertising · <a href="https://policies.google.com/technologies/ads" rel="noopener">Google Ads policies</a></li>
     </ul>
 
+    <h3>4-1. Processors and protection</h3>
+    <p>We entrust server operation to Cloudflare, Inc.; analytics, crash collection, notifications, app verification, and AI processing to Google LLC; and developer alerts to Telegram Messenger Inc. We check each provider's terms and privacy policy so that they give user data the same or equal protection as this policy and the App Store Review Guidelines require.</p>
+
+    <h3>4-2. International transfers</h3>
+    <p>Data is transferred abroad as follows for processing and storage needed to provide the app. It is sent over an encrypted network (TLS) when you use the relevant feature.</p>
+    <table>
+      <thead><tr><th>Recipient (contact)</th><th>Country</th><th>Data</th><th>Purpose</th><th>Retention</th></tr></thead>
+      <tbody>
+        <tr><td>Google LLC (<a href="https://support.google.com/policies?p=privpol_privts" rel="noopener">Google</a>)</td><td>United States and countries with Google facilities</td><td>Firebase and AdMob items in section 1</td><td>Analytics, error fixing, notifications, app verification, ads</td><td>Crash data 90 days; analytics up to 14 months; installation ID within 180 days of a deletion request; ads per Google's policy</td></tr>
+        <tr><td>Google LLC (<a href="https://support.google.com/policies?p=privpol_privts" rel="noopener">Google</a>)</td><td>United States and countries with Google facilities</td><td>Store names, memos, category names; payment alert text if you agreed</td><td>AI category suggestions and alert reading</td><td>Up to 55 days for abuse monitoring</td></tr>
+        <tr><td>Apple Inc. (<a href="https://www.apple.com/legal/privacy/contact/" rel="noopener">Apple</a>)</td><td>United States and countries with Apple facilities</td><td>The AI items above; iCloud sync data</td><td>AI processing, sync</td><td>AI input is not stored; iCloud data until you delete it</td></tr>
+        <tr><td>Cloudflare, Inc. (<a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)</td><td>United States and countries with Cloudflare facilities</td><td>Server items in 1-1</td><td>Server operation</td><td>24 months</td></tr>
+        <tr><td>Telegram Messenger Inc. (<a href="https://telegram.org/privacy" rel="noopener">telegram.org/privacy</a>)</td><td>Countries where Telegram has data centres (such as the Netherlands)</td><td>Server items in 1-1</td><td>Developer alerts</td><td>Until deleted</td></tr>
+      </tbody>
+    </table>
+    <p><strong>How to refuse, and the effect</strong>: AI alert reading and AI category suggestions can be turned off in the app; simply do not use the contact form or email. Notifications can be turned off in device settings and ad tracking can be declined. Analytics, crash collection, and the first-launch signal stop only if you stop using or delete the app. Refusing may make the related feature or the app unavailable.</p>
+
     <h2>5. Cookies and similar technologies (advertising identifiers)</h2>
     <p>Web cookies are not used. However, Google AdMob uses advertising identifiers (e.g., IDFA) and IP addresses for personalized advertising and frequency capping. On iOS 14+, when asked, you may choose "Ask App Not to Track" under App Tracking Transparency, or reset the advertising identifier under "Settings → Privacy &amp; Security → Apple Advertising."</p>
 
@@ -115,10 +149,11 @@
       <li><strong>Access / correction / deletion</strong>: You may view, edit, or delete in-app data at any time. iCloud data is managed via Apple Settings.</li>
       <li><strong>Opt-out</strong>: You may limit ads/analytics through your device settings or by uninstalling the app.</li>
       <li><strong>Inquiries</strong>: Please contact the privacy officer below to exercise your rights.</li>
+      <li><strong>Legal guardians</strong>: a guardian of a child under 14 may exercise these rights for the child.</li>
     </ul>
 
     <h2>7. Data security</h2>
-    <p>The app does not transmit your data to servers operated by the developer. iCloud sync uses Apple's encrypted CloudKit infrastructure. The app may send your memo or a store name (to suggest a category), and payment alert text if you agreed, to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
+    <p>Only the items in 1-1 are sent to the developer's server; your ledger contents are not. iCloud sync uses Apple's encrypted CloudKit infrastructure. The app may send your memo or a store name (to suggest a category), and payment alert text if you agreed, to Apple Private Cloud Compute or Google Gemini. Communication with third-party services (Apple, Firebase, AdMob) is encrypted via TLS.</p>
 
     <h2>8. Children's privacy</h2>
     <p>The app is not intended for children under the age of 13, and the developer does not knowingly collect personal information from children under 13. If we become aware that personal information from a child under 13 has been collected without proper consent, we will delete it promptly.</p>
@@ -137,7 +172,7 @@
     <p>If you have concerns about the handling of your personal information, please contact the privacy officer above first. You may also contact your local data protection authority. Users residing in the Republic of Korea may additionally contact the Korea Internet &amp; Security Agency (KISA, privacy.kisa.or.kr).</p>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-25 · Version 1.2</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-26 · Version 1.3</p>
   </div>
 </main>
 

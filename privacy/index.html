@@ -43,19 +43,19 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>개인정보처리방침</h1>
-      <p class="meta">시행일자: 2026-12-25 · 앱 이름: 자린이와 고비 (Zarinegobi) · 개발자: 자린이와 고비들</p>
+      <p class="meta">시행일자: 2026-12-26 · 앱 이름: 자린이와 고비 (Zarinegobi) · 개발자: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들(이하 "개발자")는 iOS·iPadOS 앱 <strong>자린이와 고비(Zarinegobi)</strong>(이하 "앱")의
     이용자 개인정보를 소중히 다루며, 관련 법령을 준수합니다. 본 방침은 앱 이용 과정에서의 정보 처리 내용을 투명하게 안내합니다.</p>
 
     <blockquote>
-      개발자는 이용자의 이름·전화번호·주소 등 식별가능한 개인정보를 직접 수집·저장하지 않습니다.
-      이용자가 입력한 가계부 데이터는 이용자 본인의 Apple 계정 iCloud에만 저장되며, 개발자는 이에 접근할 수 없습니다.
+      개발자는 회원가입을 받지 않으며 이름·전화번호·주소를 요구하지 않습니다. 다만 문의 글이나 메일에 직접 적은 내용, 보낸 메일 주소는 개발자에게 전달됩니다.
+      이용자가 입력한 가계부 데이터는 이용자 본인의 Apple 계정 iCloud에 저장되며, 개발자는 이에 접근할 수 없습니다.
     </blockquote>
 
     <h2>1. 수집하는 정보의 항목</h2>
-    <p>앱은 다음의 정보만을 제한적으로 처리합니다. 개발자가 직접 수집·저장하는 데이터는 존재하지 않으며, 아래 항목들은 제3자 서비스(Google, Apple)를 통해 처리됩니다.</p>
+    <p>앱은 다음 정보를 처리합니다. 개발자가 직접 받는 정보는 1-1에, 나머지는 기기와 제3자 서비스에서 처리됩니다.</p>
     <table>
       <thead><tr><th>주체</th><th>처리 항목</th><th>성격</th></tr></thead>
       <tbody>
@@ -65,11 +65,21 @@
         <tr><td>Google AdMob</td><td>광고 ID(IDFA 등), IP 주소, 광고 노출·클릭 이벤트</td><td>광고 게재 및 집계 목적</td></tr>
         <tr><td>카테고리 추천(Apple Private Cloud Compute, Google Gemini)</td><td>지출을 적을 때 입력한 메모 또는 결제 알림의 가게 이름, 카테고리 이름 목록</td><td>카테고리 추천에만 쓰고 개발자에게 전달되지 않음. 기기 안 모델로 처리되면 전송하지 않음</td></tr>
         <tr><td>결제 알림 읽기(Apple Private Cloud Compute, Google Gemini) — AI 읽기에 동의한 경우만</td><td>결제 알림 내용, 카테고리 이름 목록, 통화 설정</td><td>금액·가게·날짜·카테고리를 읽는 데 사용하며 개발자에게 전달되지 않음</td></tr>
+        <tr><td>Firebase Crashlytics(Google)</td><td>오류 발생 위치, 기기·OS 정보, 설치 식별자</td><td>오류를 찾아 고치는 데 사용</td></tr>
+        <tr><td>Firebase Cloud Messaging(Google)</td><td>설치 식별자, 푸시 토큰</td><td>소식 알림 발송</td></tr>
+        <tr><td>Firebase App Check(Google, Apple)</td><td>기기 증명 토큰</td><td>정상 앱의 요청인지 확인</td></tr>
       </tbody>
     </table>
 
     <h3>1-1. 개발자가 직접 수집하는 정보</h3>
-    <p>없습니다. 회원가입 절차가 없으며, 개발자 운영 서버에 이용자 데이터를 저장하지 않습니다.</p>
+    <p>개발자는 Cloudflare에서 운영하는 서버와 메일로 다음을 받습니다. 사용자나 기기를 알아볼 식별값은 함께 보내지 않습니다.</p>
+    <ul>
+      <li><strong>첫 실행</strong>: 앱을 처음 설치해 켰을 때 플랫폼, 앱 버전, 언어, 기기 모델, OS 버전</li>
+      <li><strong>앱 안 문의하기</strong>: 작성한 글과 플랫폼, 앱 버전, 언어, 기기 모델, OS 버전</li>
+      <li><strong>결제 현황</strong>: Apple이 보내는 구매·갱신·환불 알림의 상품, 가격, 통화, 스토어 국가, 알림 종류</li>
+      <li><strong>메일 문의·제보</strong>: 보낸 메일 주소와 내용</li>
+    </ul>
+    <p>위 서버의 내용은 개발자가 확인할 수 있도록 Telegram 메시지로도 전달됩니다. 서버 접속 기록(IP 주소 등)은 Cloudflare가 처리합니다.</p>
 
     <h3>1-2. 결제 알림 가져오기</h3>
     <p>이용자가 단축어 자동화를 설정하면 앱이 결제 알림 글을 받습니다.</p>
@@ -99,6 +109,13 @@
       <li><strong>결제 알림 글</strong>: 처리하지 않은 알림은 받은 지 30일, 결제가 아니라고 걸러낸 알림은 7일이 지나면 지웁니다. ‘결제로 받는 알림’·‘안 받는 알림’으로 정한 글은 이용자가 목록에서 뺄 때까지 기기에 남습니다. AI 업체에 전송된 내용은 각 업체의 정책에 따릅니다.</li>
     </ul>
 
+    <h3>3-1. 파기 절차와 방법</h3>
+    <ul>
+      <li>서버의 첫 실행·결제 현황·문의 기록은 저장일부터 24개월이 지나면 매일 한 번 자동으로 삭제합니다.</li>
+      <li>메일 문의는 처리가 끝나 더 필요하지 않으면 삭제합니다. Telegram에 남은 메시지는 삭제를 요청하면 지웁니다.</li>
+      <li>전자 파일은 복구할 수 없는 방법으로 삭제합니다. 기기 안 데이터는 앱에서 지우거나 앱을 삭제하면 없어집니다.</li>
+    </ul>
+
     <h2>4. 제3자 제공 및 처리 위탁</h2>
     <p>개발자는 이용자의 동의 없이 이용자 정보를 제3자에게 제공·판매하지 않습니다. 아래 서비스는 앱 구동 및 통계·광고 기능을 위해 이용됩니다.</p>
     <ul>
@@ -109,6 +126,23 @@
       <li><strong>Google LLC (Google AdMob)</strong> — 광고 게재 · <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener">Google 광고 정책</a></li>
     </ul>
 
+    <h3>4-1. 처리 위탁과 보호</h3>
+    <p>서버 운영(Cloudflare, Inc.), 통계·오류 수집·알림·앱 확인·AI 처리(Google LLC), 개발자 알림 전달(Telegram Messenger Inc.)을 맡깁니다. 개발자는 이용자 정보를 받는 업체가 이 방침 및 App Store 심사 지침이 요구하는 것과 같은 수준으로 보호하도록 각 업체의 약관과 개인정보 정책을 확인하고 이용합니다.</p>
+
+    <h3>4-2. 국외 이전</h3>
+    <p>앱 기능 제공에 필요한 처리 위탁·보관을 위해 다음과 같이 국외로 이전합니다. 모두 해당 기능을 쓰는 시점에 암호화된 네트워크(TLS)로 전송합니다.</p>
+    <table>
+      <thead><tr><th>받는 자(연락처)</th><th>국가</th><th>항목</th><th>목적</th><th>보유 기간</th></tr></thead>
+      <tbody>
+        <tr><td>Google LLC (<a href="https://support.google.com/policies?p=privpol_privts" rel="noopener">Google</a>)</td><td>미국 및 Google 시설이 있는 국가</td><td>1의 Firebase·AdMob 항목</td><td>통계, 오류 수정, 알림, 앱 확인, 광고</td><td>오류 기록 90일, 통계 최대 14개월, 설치 식별자는 삭제 요청 후 180일 이내, 광고는 Google 정책</td></tr>
+        <tr><td>Google LLC (<a href="https://support.google.com/policies?p=privpol_privts" rel="noopener">Google</a>)</td><td>미국 및 Google 시설이 있는 국가</td><td>가게 이름·메모·카테고리 이름, 동의한 경우 결제 알림 글</td><td>AI 카테고리 추천, 알림 읽기</td><td>부정 사용 탐지를 위해 최대 55일</td></tr>
+        <tr><td>Apple Inc. (<a href="https://www.apple.com/legal/privacy/contact/" rel="noopener">Apple</a>)</td><td>미국 등 Apple 시설이 있는 국가</td><td>위 AI 처리 항목, iCloud 동기화 데이터</td><td>AI 처리, 동기화</td><td>AI 처리 내용은 저장하지 않음, iCloud는 이용자가 지울 때까지</td></tr>
+        <tr><td>Cloudflare, Inc. (<a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)</td><td>미국 및 Cloudflare 시설이 있는 국가</td><td>1-1의 서버 수신 항목</td><td>서버 운영</td><td>24개월</td></tr>
+        <tr><td>Telegram Messenger Inc. (<a href="https://telegram.org/privacy" rel="noopener">telegram.org/privacy</a>)</td><td>Telegram이 데이터센터를 둔 국가(네덜란드 등)</td><td>1-1의 서버 수신 항목</td><td>개발자 알림</td><td>삭제할 때까지</td></tr>
+      </tbody>
+    </table>
+    <p><strong>거부 방법과 효과</strong>: AI 알림 읽기와 AI 카테고리 추천은 앱에서 끌 수 있고, 문의하기와 메일은 쓰지 않으면 됩니다. 알림은 기기 설정에서 끌 수 있고 광고 추적은 거부할 수 있습니다. 통계·오류 수집·첫 실행 신호는 앱을 쓰지 않거나 삭제해야 멈춥니다. 거부하면 해당 기능이나 앱을 이용할 수 없을 수 있습니다.</p>
+
     <h2>5. 쿠키 및 유사 기술(광고 식별자)</h2>
     <p>웹 쿠키는 사용하지 않습니다. 단, Google AdMob은 맞춤형 광고 및 빈도 제어를 위해 광고 식별자(IDFA 등) 및 IP 주소를 사용합니다. 이용자는 iOS 14 이상에서 App Tracking Transparency(ATT) 요청에 대해 "추적 허용 안 함"을 선택하거나, "설정 → 개인정보 보호 및 보안 → Apple 광고"에서 광고 ID를 초기화할 수 있습니다.</p>
 
@@ -117,10 +151,11 @@
       <li><strong>열람·수정·삭제</strong>: 앱 내 데이터는 언제든지 열람·수정·삭제할 수 있습니다. iCloud 데이터는 Apple 설정에서 관리됩니다.</li>
       <li><strong>처리 정지</strong>: 앱 삭제 또는 기기 설정을 통해 광고·통계 수집을 제한할 수 있습니다.</li>
       <li><strong>문의</strong>: 아래 개인정보 보호책임자 연락처로 행사하실 수 있습니다.</li>
+      <li><strong>법정대리인</strong>: 만 14세 미만 아동의 법정대리인은 아동의 정보에 대해 위 권리를 행사할 수 있습니다.</li>
     </ul>
 
     <h2>7. 데이터 안전성 확보</h2>
-    <p>앱은 이용자 데이터를 개발자가 운영하는 서버로 전송하지 않으며, iCloud 동기화는 Apple의 암호화된 CloudKit 인프라를 사용합니다. 카테고리 추천을 위해 메모나 가게 이름을, 동의한 경우 결제 알림 글을 Apple Private Cloud Compute 또는 Google Gemini로 보낼 수 있으며, 제3자 서비스(Apple, Firebase, AdMob)와의 통신은 TLS로 암호화됩니다.</p>
+    <p>개발자 서버로는 1-1의 항목만 전송합니다. 가계부 내용은 전송하지 않으며, iCloud 동기화는 Apple의 암호화된 CloudKit 인프라를 사용합니다. 카테고리 추천을 위해 메모나 가게 이름을, 동의한 경우 결제 알림 글을 Apple Private Cloud Compute 또는 Google Gemini로 보낼 수 있으며, 제3자 서비스(Apple, Firebase, AdMob)와의 통신은 TLS로 암호화됩니다.</p>
 
     <h2>8. 아동의 개인정보</h2>
     <p>앱은 만 13세 미만 아동을 주요 대상으로 하지 않으며, 개발자가 만 13세 미만 아동으로부터 직접 개인정보를 수집하지 않습니다. 법정 대리인의 동의 없이 아동의 개인정보가 수집된 사실이 확인될 경우 즉시 삭제합니다.</p>
@@ -145,7 +180,7 @@
     </ul>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">시행일자: 2026-12-25 · 버전 1.2</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">시행일자: 2026-12-26 · 버전 1.3</p>
   </div>
 </main>
 
