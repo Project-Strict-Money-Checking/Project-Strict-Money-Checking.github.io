@@ -85,7 +85,7 @@
       <li><strong>On-device storage</strong>: the text is stored unmasked on your device and is not synced through CloudKit. Text with no number that looks like an amount is not stored. While consent is off, received text is not stored.</li>
       <li><strong>Sending to AI</strong>: alert text is sent only if you agree to “Allow Alert Analysis”. On iOS 27 or later it goes to Apple Private Cloud Compute first; if that is unavailable or cannot read it, it goes to Google Gemini (Firebase AI Logic).</li>
       <li><strong>Masking</strong>: names, card numbers, running totals and balances are masked before sending to Gemini. Masking follows fixed rules, so some formats may not be fully masked.</li>
-      <li><strong>Not sent</strong>: the text of alerts you chose not to receive and of Apple Pay payments is not sent to AI. If category suggestions are on, the store name and category names are used for suggestions whether or not you agreed.</li>
+      <li><strong>Not sent</strong>: the text of alerts you chose not to receive and of Apple Pay payments is not sent to AI. If category suggestions are on, the store name and category names are used for suggestions.</li>
       <li><strong>Withdrawing consent</strong>: you can turn it off anytime on the Payment Auto-Entry screen. Without consent, you cannot use Payment Auto-Entry. Alerts received while it is off are not stored; alerts received before you turned it off stay on your device for the retention period below.</li>
       <li><strong>Reports</strong>: if you choose to email us a misread alert, the developer receives the text masked as above.</li>
     </ul>
