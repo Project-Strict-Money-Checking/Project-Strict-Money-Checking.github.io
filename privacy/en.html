@@ -42,7 +42,7 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: 2026-12-26 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
+      <p class="meta">Effective date: 2026-12-27 · App: Zarinegobi (자린이와 고비) · Developer: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들 ("the developer") values the privacy of users of the iOS/iPadOS application <strong>Zarinegobi (자린이와 고비)</strong> ("the app") and complies with applicable laws. This policy transparently describes how information is handled while you use the app.</p>
@@ -62,7 +62,7 @@
         <tr><td>Firebase Analytics (Google)</td><td>Anonymous app events, device model/OS/language, app version, coarse region</td><td>Aggregate stats for quality improvement</td></tr>
         <tr><td>Google AdMob</td><td>Advertising identifier (IDFA etc.), IP address, ad impressions/clicks</td><td>Ad delivery and measurement</td></tr>
         <tr><td>Category suggestions (Apple Private Cloud Compute, Google Gemini)</td><td>The memo you enter for an expense or the store name in a payment alert, and your list of category names</td><td>Used only to suggest a category, not shared with the developer. Not sent when the on-device model handles it</td></tr>
-        <tr><td>Payment alert reading (Apple Private Cloud Compute, Google Gemini) — only if you agree to AI reading</td><td>Payment alert text, your category names, currency setting</td><td>Used to read the amount, store, date and category; not shared with the developer</td></tr>
+        <tr><td>Payment alert reading (Apple Private Cloud Compute, Google Gemini) — only if you agree to AI reading</td><td>Payment alert text, time received, currency setting, and your category names (if AI Category Suggestion is on)</td><td>Used to read the amount, store, date and category; not shared with the developer</td></tr>
         <tr><td>Firebase Crashlytics (Google)</td><td>Where a crash happened, device and OS details, installation identifier</td><td>Finding and fixing errors</td></tr>
         <tr><td>Firebase Cloud Messaging (Google)</td><td>Installation identifier, push token</td><td>Sending news notifications</td></tr>
         <tr><td>Firebase App Check (Google, Apple)</td><td>Device attestation token</td><td>Checking that requests come from the genuine app</td></tr>
@@ -79,11 +79,12 @@
     </ul>
     <p>What reaches the server is also forwarded to the developer as a Telegram message. Cloudflare processes server connection logs (such as IP address).</p>
 
-    <h3>1-2. Importing payment alerts</h3>
+    <h3>1-2. Payment Auto-Entry</h3>
     <p>If you set up a Shortcuts automation, the app receives the text of your payment alerts.</p>
     <ul>
-      <li><strong>On-device storage</strong>: the text is stored unmasked on your device and is not synced through CloudKit. Text with no number that looks like an amount is not stored. While consent is off, received text is not stored.</li>
-      <li><strong>Sending to AI</strong>: alert text is sent only if you agree to “Allow Alert Analysis”. On iOS 27 or later it goes to Apple Private Cloud Compute first; if that is unavailable or cannot read it, it goes to Google Gemini (Firebase AI Logic).</li>
+      <li><strong>On-device storage</strong>: the text is stored unmasked on your device and is not synced through CloudKit. Text with no number that looks like an amount is not stored. While consent is off, received text is not stored. If you have not yet chosen whether to consent, it is stored only on your device and not sent to AI.</li>
+      <li><strong>Sending to AI</strong>: alert text is sent only if you agree to “Allow Alert Analysis”. On iOS 27 or later it goes to Apple Private Cloud Compute first; if that is unavailable or cannot read it, it goes to Google Gemini (Firebase AI Logic). This can happen right after an alert is received, without you opening the app, as well as when you open the app.</li>
+      <li><strong>Live Activity</strong>: the store, amount and category of a payment are shown on the Lock Screen and in the Dynamic Island to ask whether to record it. It can stay on the Lock Screen for about 2 hours, where others may see it. You can turn off Live Activities for the app in your device settings.</li>
       <li><strong>Masking</strong>: names, card numbers, running totals and balances are masked before sending to Gemini. Masking follows fixed rules, so some formats may not be fully masked.</li>
       <li><strong>Not sent</strong>: the text of Apple Pay payment alerts is not sent to AI. If category suggestions are on, the store name and category names are used for suggestions.</li>
       <li><strong>Withdrawing consent</strong>: you can turn it off anytime on the Payment Auto-Entry screen. Without consent, you cannot use Payment Auto-Entry. Alerts received while it is off are not stored; alerts received before you turned it off stay on your device for the retention period below.</li>
@@ -104,7 +105,7 @@
       <li><strong>iCloud data</strong>: retained according to Apple's iCloud policy; you may delete it in Apple Settings.</li>
       <li><strong>Firebase Analytics data</strong>: retained per Google's default retention (up to 14 months).</li>
       <li><strong>AdMob data</strong>: retained per Google's policies; you may reset the advertising identifier or limit tracking in device settings.</li>
-      <li><strong>Payment alert text</strong>: unprocessed alerts are deleted after 30 days, and alerts filtered out as non-payments after 7 days. Content sent to an AI provider is handled under that provider's policy.</li>
+      <li><strong>Payment alert text</strong>: alerts you record or delete are removed right away. Unprocessed alerts are deleted when you open the app more than 30 days after they were received, and alerts AI filtered out as non-payments more than 7 days after. Content sent to an AI provider is handled under that provider's policy.</li>
     </ul>
 
     <h3>3-1. How data is destroyed</h3>
@@ -172,7 +173,7 @@
     <p>If you have concerns about the handling of your personal information, please contact the privacy officer above first. You may also contact your local data protection authority. Users residing in the Republic of Korea may additionally contact the Korea Internet &amp; Security Agency (KISA, privacy.kisa.or.kr).</p>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-26 · Version 1.3</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">Effective date: 2026-12-27 · Version 1.4</p>
   </div>
 </main>
 
