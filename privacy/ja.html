@@ -42,7 +42,7 @@
     <header class="doc-head">
       <div class="tag">PRIVACY POLICY</div>
       <h1>プライバシーポリシー</h1>
-      <p class="meta">施行日: 2026-12-27 · アプリ: ザリネゴビ（Zarinegobi / 자린이와 고비）· 開発者: 자린이와 고비들</p>
+      <p class="meta">施行日: 2026-12-28 · アプリ: ザリネゴビ（Zarinegobi / 자린이와 고비）· 開発者: 자린이와 고비들</p>
     </header>
 
     <p>자린이와 고비들（以下「開発者」）は、iOS・iPadOS 向けアプリ <strong>ザリネゴビ（Zarinegobi）</strong>（以下「本アプリ」）の利用者のプライバシーを尊重し、関連法令を遵守します。本ポリシーは、本アプリ利用時の情報の取り扱いについて透明に説明するものです。</p>
@@ -63,6 +63,7 @@
         <tr><td>Google AdMob</td><td>広告識別子（IDFA 等）、IP アドレス、広告表示・クリックイベント</td><td>広告配信・効果測定目的</td></tr>
         <tr><td>カテゴリのおすすめ（Apple Private Cloud Compute、Google Gemini）</td><td>支出の記録時に入力したメモまたは決済通知のお店の名前と、カテゴリ名の一覧</td><td>カテゴリのおすすめにのみ使用し、開発者には共有されません。デバイス上のモデルで処理される場合は送信しません</td></tr>
         <tr><td>決済通知の読み取り（Apple Private Cloud Compute、Google Gemini）— AI読み取りに同意した場合のみ</td><td>決済通知の本文、受信時刻、通貨設定、カテゴリ名の一覧（AIカテゴリ推薦がオンの場合）</td><td>金額・お店・日付・カテゴリの読み取りに使用し、開発者には共有されません</td></tr>
+        <tr><td>位置情報に基づくおすすめ（アプリ、Apple マップ）— オンにして位置情報を許可した場合のみ</td><td>現在地、ショートカットに設定した場所の名前と座標、場所の検索語</td><td>近くのショートカットの優先表示と場所の検索に使用し、開発者には共有されません</td></tr>
         <tr><td>Firebase Crashlytics（Google）</td><td>エラーの発生箇所、端末・OS 情報、インストール識別子</td><td>エラーの調査と修正</td></tr>
         <tr><td>Firebase Cloud Messaging（Google）</td><td>インストール識別子、プッシュトークン</td><td>お知らせ通知の送信</td></tr>
         <tr><td>Firebase App Check（Google、Apple）</td><td>端末証明トークン</td><td>正規のアプリからの要求かの確認</td></tr>
@@ -91,12 +92,22 @@
       <li><strong>報告</strong>: 読み間違えた通知を利用者がメールで送る場合、上記のとおり隠した本文が開発者に届きます。</li>
     </ul>
 
+    <h3>1-3. 位置情報</h3>
+    <p>本アプリのショートカット設定で「位置情報に基づくおすすめ」をオンにした場合にのみ、次のとおり位置情報を使用します。</p>
+    <ul>
+      <li><strong>現在地</strong>: アプリの使用中とショートカットウィジェットの更新時に確認し、近くのショートカットを先に表示します。距離の計算は端末内で行い、現在地や移動履歴を家計簿に保存しません。</li>
+      <li><strong>支出場所</strong>: 利用者がショートカットに設定した場所の名前と座標は、ほかの家計簿データと一緒に端末と利用者の iCloud に保存します。</li>
+      <li><strong>場所の検索</strong>: 場所の選択画面では、検索語、地図に表示中の地域、選んだ地点の座標を Apple マップに送ります。位置情報を許可している場合、地図は現在地の周辺から始まります。</li>
+      <li><strong>オフにする方法</strong>: 「位置情報に基づくおすすめ」をオフにするか、端末の設定で位置情報の許可を取り消せます。ショートカットは位置情報なしでも使え、設定した場所は、この機能がオンのときにショートカットを編集して削除するか、ショートカット自体を削除すると消えます。</li>
+    </ul>
+
     <h2>2. 利用目的</h2>
     <ol>
       <li>家計簿機能の提供: 入力データを端末および iCloud に保存・同期します。</li>
       <li>品質改善: Firebase Analytics の匿名統計に基づき、クラッシュ検出や機能改善に活用します。</li>
       <li>広告配信: Google AdMob を通じてアプリ内広告を表示し、広告識別子で表示頻度を制御します。</li>
       <li>決済通知からの記録: 通知から金額・お店・日付・カテゴリを読み取り、支出の記録を補助します。</li>
+      <li>位置情報に基づくおすすめ: 現在地に近いショートカットを先に表示します。</li>
     </ol>
 
     <h2>3. 保有期間</h2>
@@ -105,6 +116,7 @@
       <li><strong>iCloud データ</strong>: Apple の iCloud ポリシーに従い保管され、利用者は Apple 設定から削除可能です。</li>
       <li><strong>Firebase Analytics データ</strong>: Google の既定保管期間（最長 14 か月）に従います。</li>
       <li><strong>AdMob データ</strong>: Google の方針に従います。利用者は端末設定で広告識別子をリセットまたは追跡制限できます。</li>
+      <li><strong>位置情報</strong>: 現在地は近くのショートカットを探すためにのみ使用し、保存しません。ショートカットに設定した場所は、利用者が削除するまで端末／iCloud に保存されます。</li>
       <li><strong>決済通知の本文</strong>: 記録または削除した通知はすぐに削除します。未処理の通知は受信から30日、AI が決済ではないと除外した通知は受信から7日が過ぎた後、アプリを開いたときに削除します。AI事業者に送信した内容は各社のポリシーに従います。</li>
     </ul>
 
@@ -121,6 +133,7 @@
       <li><strong>Apple Inc.（iCloud / CloudKit）</strong>— デバイス間同期 · <a href="https://www.apple.com/legal/privacy/ja/" rel="noopener">Apple プライバシーポリシー</a></li>
       <li><strong>Google LLC（Firebase Analytics）</strong>— 匿名使用統計 · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase プライバシーとセキュリティ</a></li>
       <li><strong>Apple Inc.（Private Cloud Compute）</strong>— 決済通知の読み取り、カテゴリのおすすめ（iOS・macOS 27 以降）· <a href="https://security.apple.com/documentation/private-cloud-compute" rel="noopener">Private Cloud Compute セキュリティガイド</a></li>
+      <li><strong>Apple Inc.（Apple マップ）</strong>— 場所の検索、地図の表示 · <a href="https://www.apple.com/legal/privacy/data/ja/apple-maps/" rel="noopener">Apple マップとプライバシー</a></li>
       <li><strong>Google LLC（Firebase AI Logic、Gemini）</strong>— 決済通知の読み取り、カテゴリのおすすめ · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase プライバシーとセキュリティ</a></li>
       <li><strong>Google LLC（Google AdMob）</strong>— 広告配信 · <a href="https://policies.google.com/technologies/ads?hl=ja" rel="noopener">Google 広告ポリシー</a></li>
     </ul>
@@ -135,12 +148,12 @@
       <tbody>
         <tr><td>Google LLC（<a href="https://support.google.com/policies?p=privpol_privts" rel="noopener">Google</a>）</td><td>米国および Google の施設がある国</td><td>1の Firebase・AdMob の項目</td><td>統計、エラー修正、通知、アプリ確認、広告</td><td>エラー記録90日、統計は最長14か月、インストール識別子は削除要求から180日以内、広告は Google のポリシー</td></tr>
         <tr><td>Google LLC（<a href="https://support.google.com/policies?p=privpol_privts" rel="noopener">Google</a>）</td><td>米国および Google の施設がある国</td><td>お店の名前・メモ・カテゴリ名、同意した場合は決済通知の本文</td><td>AI カテゴリ提案、通知の読み取り</td><td>不正利用の検知のため最長55日</td></tr>
-        <tr><td>Apple Inc.（<a href="https://www.apple.com/legal/privacy/contact/" rel="noopener">Apple</a>）</td><td>米国など Apple の施設がある国</td><td>上記の AI 処理項目、iCloud 同期データ</td><td>AI 処理、同期</td><td>AI への入力は保存しない。iCloud は利用者が削除するまで</td></tr>
+        <tr><td>Apple Inc.（<a href="https://www.apple.com/legal/privacy/contact/" rel="noopener">Apple</a>）</td><td>米国など Apple の施設がある国</td><td>上記の AI 処理項目、iCloud 同期データ、場所の検索語・地図の地域・選んだ地点の座標</td><td>AI 処理、同期、場所の検索</td><td>AI への入力は保存しない。iCloud は利用者が削除するまで。地図は Apple のポリシー</td></tr>
         <tr><td>Cloudflare, Inc.（<a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>）</td><td>米国および Cloudflare の施設がある国</td><td>1-1のサーバー受信項目</td><td>サーバー運営</td><td>24か月</td></tr>
         <tr><td>Telegram Messenger Inc.（<a href="https://telegram.org/privacy" rel="noopener">telegram.org/privacy</a>）</td><td>Telegram のデータセンターがある国（オランダ等）</td><td>1-1のサーバー受信項目</td><td>開発者への通知</td><td>削除するまで</td></tr>
       </tbody>
     </table>
-    <p><strong>拒否の方法と影響</strong>: AI による通知の読み取りと AI カテゴリ提案はアプリでオフにできます。お問い合わせとメールは利用しなければ送信されません。通知は端末の設定でオフにでき、広告のトラッキングは拒否できます。統計・エラー収集・初回起動の信号は、アプリの利用をやめるか削除すると止まります。拒否すると該当機能やアプリを利用できない場合があります。</p>
+    <p><strong>拒否の方法と影響</strong>: AI による通知の読み取り、AI カテゴリ提案、位置情報に基づくおすすめはアプリでオフにできます。お問い合わせとメールは利用しなければ送信されません。通知は端末の設定でオフにでき、広告のトラッキングは拒否できます。統計・エラー収集・初回起動の信号は、アプリの利用をやめるか削除すると止まります。拒否すると該当機能やアプリを利用できない場合があります。</p>
 
     <h2>5. Cookie および類似技術（広告識別子）</h2>
     <p>ウェブ Cookie は使用しません。ただし Google AdMob は、パーソナライズ広告および頻度制御のため広告識別子（IDFA 等）と IP アドレスを利用します。iOS 14 以上では、App Tracking Transparency（ATT）のダイアログで「トラッキングしない」を選択するか、「設定 → プライバシーとセキュリティ → Apple 広告」で広告識別子をリセットできます。</p>
@@ -173,7 +186,7 @@
     <p>個人情報の取り扱いについてご懸念がある場合は、まず上記のプライバシー責任者までご連絡ください。必要に応じて、各国の個人情報保護当局へ相談することも可能です。日本の利用者は個人情報保護委員会（ppc.go.jp）、韓国の利用者は韓国インターネット振興院（KISA, privacy.kisa.or.kr）にご相談いただけます。</p>
 
     <hr class="hr-hairline" />
-    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">施行日: 2026-12-27 · バージョン 1.4</p>
+    <p class="mono" style="color: var(--muted); font-size: 0.85rem;">施行日: 2026-12-28 · バージョン 1.5</p>
   </div>
 </main>
 
